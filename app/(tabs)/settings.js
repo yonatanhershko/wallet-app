@@ -335,7 +335,7 @@ export default function SettingsScreen() {
 const styles = StyleSheet.create({
     container: {
         flex: 1,
-        backgroundColor: "#0f1115",
+        backgroundColor: COLORS.backgroundDark,
     },
     header: {
         flexDirection: "row",

@@ -220,7 +220,7 @@ export default function RecurringScreen() {
 const styles = StyleSheet.create({
     container: {
         flex: 1,
-        backgroundColor: "#0f0f12",
+        backgroundColor: COLORS.backgroundDark,
     },
     header: {
         flexDirection: "row",
@@ -263,7 +263,7 @@ const styles = StyleSheet.create({
         right: -40,
         width: 128,
         height: 128,
-        backgroundColor: "rgba(37,106,244,0.2)",
+        backgroundColor: COLORS.primaryGlow,
         borderRadius: 64,
     },
     summaryContent: {
@@ -293,7 +293,7 @@ const styles = StyleSheet.create({
     },
     filterContainer: {
         flexDirection: "row",
-        backgroundColor: "rgba(24,24,27,0.8)",
+        backgroundColor: COLORS.backgroundDark,
         borderRadius: SIZES.radius.md,
         padding: 4,
         borderWidth: 1,

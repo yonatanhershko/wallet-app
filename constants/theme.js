@@ -19,6 +19,37 @@ export const COLORS = {
     cardBg: "rgba(255, 255, 255, 0.03)",
 };
 
+//FEATURE
+export const dayColors = {
+    primary: "#256af4",
+    primaryGlow: "#5e92ff",
+    backgroundDark: "#F9FAFB",
+    surfaceDark: "#FFFFFF",
+    neonGreen: "#10b981", 
+    neonOrange: "#f97316", 
+    danger: "#ef4444",
+    white: "#111827", 
+    textPrimary: "#111827",
+    textSecondary: "#4B5563",
+    textMuted: "#9CA3AF",
+    glassBg: "rgba(0, 0, 0, 0.03)",
+    glassBorder: "rgba(0, 0, 0, 0.08)",
+    inputBg: "rgba(0, 0, 0, 0.05)",
+    inputBorder: "rgba(0, 0, 0, 0.1)",
+    overlay: "rgba(255, 255, 255, 0.6)",
+    modalBg: "#FFFFFF",
+    cardBg: "rgba(0, 0, 0, 0.03)",
+};
+
+// export const COLORS = { ...darkColors };
+
+// export const setThemeColors = (themeName) => {
+//     const colorsObj = themeName === "light" ? lightColors : darkColors;
+//     Object.keys(colorsObj).forEach((key) => {
+//         COLORS[key] = colorsObj[key];
+//     });
+// };
+
 export const FONTS = {
     regular: "Inter_400Regular",
     medium: "Inter_500Medium",
